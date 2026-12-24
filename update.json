@@ -1,1 +1,1 @@
-{"notes":"إصلاح كراش الفتح على بوكو وأندرويد الحديثة: تسجيل المستقبِل الداخلي بعلم غير مُصدَّر.","url":"https://github.com/moalkabo/call-recorder/releases/download/v1.1/call-recorder-1.1.apk","versionCode":2,"versionName":"1.1"}
+{"versionCode": 3, "versionName": "1.2", "url": "https://github.com/moalkabo/call-recorder/releases/download/v1.2/call-recorder-1.2.apk", "notes": "إصلاح التسجيل والصوت: تسجيل من الميكروفون مع قياس مستوى الصوت والتبديل التلقائي لو المصدر صامت، وتحديث داخلي بشريط تنزيل."}
